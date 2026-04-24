@@ -1,0 +1,18 @@
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# Editor backups
+*.swp
+*.swo
+*~
+
+# System temporary files
+*.tmp
+*.temp
+
+# MirAI OS internal logs (local only)
+mirai_os_logs/
+mirai_os_cache/
+
+# Do NOT ignore .txt (research data)
